@@ -1,0 +1,25 @@
+{
+  "session": "yomivisuals-2026-12",
+  "outputPath": "docs/brand-identity",
+  "completedModules": [
+    "10_purpose-why.md",
+    "20_positioning.md",
+    "30_audience-niche.md",
+    "40_personality-archetype.md",
+    "50_voice-tone.md",
+    "60_narrative-story.md",
+    "70_founder-tension.md",
+    "90_SYNTHESIS.md"
+  ],
+  "inProgressModule": null,
+  "nextModule": null,
+  "participants": [],
+  "sources": [
+    "https://github.com/ONARU-HQ/yomivisuals/blob/a348cfbdfb13ed222b371494afbaddcc97cceb8c/src/routes/services.index.tsx"
+  ],
+  "notes": [
+    "Written modules complete. Editorial proposals pending owner review.",
+    "Which campaign has clearance to show the whole journey from brief to rollout?"
+  ],
+  "lastUpdated": "2026-12-22T09:41:48Z"
+}
